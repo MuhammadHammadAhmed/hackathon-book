@@ -1,55 +1,45 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.0.0 -> 1.0.0
+Modified principles: None (all new content)
+Added sections: Core Principles, Technology Stack, Development Workflow, Governance
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending
+- .specify/templates/spec-template.md: ⚠ pending
+- .specify/templates/tasks-template.md: ⚠ pending
+- .specify/templates/commands/*.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# Hackathon Book Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI/Spec-Driven Development
+Every aspect of book creation, including content generation and deployment, MUST be driven by AI using Spec-Kit Plus and Claude Code. Manual intervention should be minimized.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Integrated RAG Chatbot
+The published book MUST include an embedded Retrieval-Augmented Generation (RAG) chatbot. This chatbot MUST leverage OpenAI Agents/ChatKit SDKs, FastAPI, Neon Serverless Postgres, and Qdrant Cloud Free Tier to answer user questions about the book's content, including user-selected text.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Docusaurus & GitHub Pages Deployment
+The book MUST be written using Docusaurus for static site generation and deployed to GitHub Pages for public accessibility. The deployment process MUST be automated.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Content Accuracy & Relevance
+The RAG chatbot MUST provide accurate and relevant answers based solely on the book's content. Mechanisms for content validation and retrieval effectiveness MUST be in place.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Scalability & Maintainability
+The chatbot's backend (FastAPI, Neon, Qdrant) MUST be designed with scalability and maintainability in mind, ensuring efficient performance and ease of updates.
 
-### [PRINCIPLE_6_NAME]
+## Technology Stack
 
+The project MUST exclusively use Docusaurus for static site generation, OpenAI Agents/ChatKit SDKs for chatbot intelligence, FastAPI for API backend, Neon Serverless Postgres for relational data, and Qdrant Cloud Free Tier for vector search.
 
-[PRINCIPLE__DESCRIPTION]
+## Development Workflow
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Development MUST adhere to Spec-Driven Development (SDD) principles using Spec-Kit Plus. All code changes MUST be thoroughly tested. Continuous integration and deployment (CI/CD) practices MUST be followed for automated builds, tests, and deployments.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution defines the foundational principles and technical direction for the Hackathon Book Project. Amendments to this document require team consensus and MUST be versioned semantically. All contributions MUST align with these principles. Non-compliance requires documented justification and explicit approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-11-28 | **Last Amended**: 2025-11-28
